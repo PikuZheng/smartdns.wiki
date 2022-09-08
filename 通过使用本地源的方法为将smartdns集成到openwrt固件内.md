@@ -3,34 +3,37 @@
 1. 建一个本地源文件夹，比如我的是 localsource
 2. 在本地源文件夹内建两个子文件夹，分别命名为 smartdns 和 luci-app-smartdns
 3. 复制 smartdns 项目中 package/openwrt/ 内所有文件和子文件夹到 localsource/smartdns/ 
-4. 复制 smartdns 项目中的 /src/ 内所有文件和子文件夹到 localsource/smartdns/src/
-5. 复制 smartdns 项目中 package/luci-compat/files/luci/ 内所有文件和子文件夹到 localsource/luci-app-smartdns/luasrc/
+   复制 smartdns 项目中的 /src/ 内所有文件和子文件夹到 localsource/smartdns/src/
+4. 复制 smartdns 项目中 package/luci-compat/files/luci/ 内所有文件和子文件夹到 localsource/luci-app-smartdns/luasrc/
 
    复制 smartdns 项目中 package/luci-compat/files/etc/ 内所有文件和子文件夹到 localsource/luci-app-smartdns/root/etc/
 
    复制 smartdns 项目中 package/luci-compat/control/ 内所有文件和子文件夹到 localsource/luci-app-smartdns/control/
 
+   复制 smartdns 项目中 package/luci-compat/files/luci/i18n/smartdns.zh-cn.po 到 localsource/luci-app-smartdns/po/zh-cn/
+
    （此处也可直接引用 luci-app-smartdns 项目 lede 分支文件）
-6. 复制 luci-app-smartdns 项目 lede 分支中的 Makefile 文件到 localsource/luci-app-smartdns/
+5. 复制 luci-app-smartdns 项目 lede 分支中的 Makefile 文件到 localsource/luci-app-smartdns/
 
 此时 localsource 文件夹结构如下（以下只显示第一层子文件夹和文件，其他省略；其中带<>的表示文件夹，其他为文件）：
 ```
 root@localhost:~/localsource# tree -L 2
 .
-├── <luci-app-smartdns>
+├── <luci-app-smartdns>              <-----此文件夹结构与 luci-app-smartdns 项目完全相同
 │   ├── <control>
 │   ├── <luasrc>
 │   ├── Makefile
+│   ├── po
 │   └── <root>
 └── <smartdns>
     ├── address.conf
     ├── blacklist-ip.conf
     ├── <control>
     ├── custom.conf
-    ├── debian-binary
+    ├── debian-binary              <-----此文件不必要，但由于复制方便所以在此处
     ├── <files>
     ├── Makefile
-    ├── make.sh
+    ├── make.sh              <-----此文件不必要，但由于复制方便所以在此处
     └── <src>
 ```
 ### 修改文件
