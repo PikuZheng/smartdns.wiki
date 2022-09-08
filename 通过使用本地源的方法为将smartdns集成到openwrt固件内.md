@@ -5,8 +5,11 @@
 3. 复制 smartdns 项目中 package/openwrt/ 内所有文件和子文件夹到 localsource/smartdns/ 
 4. 复制 smartdns 项目中的 /src/ 内所有文件和子文件夹到 localsource/smartdns/src/
 5. 复制 smartdns 项目中 package/luci-compat/files/luci/ 内所有文件和子文件夹到 localsource/luci-app-smartdns/luasrc/
+
    复制 smartdns 项目中 package/luci-compat/files/etc/ 内所有文件和子文件夹到 localsource/luci-app-smartdns/root/etc/
+
    复制 smartdns 项目中 package/luci-compat/control/ 内所有文件和子文件夹到 localsource/luci-app-smartdns/control/
+
    （此处也可直接引用 luci-app-smartdns 项目 lede 分支文件）
 6. 复制 luci-app-smartdns 项目 lede 分支中的 Makefile 文件到 localsource/luci-app-smartdns/
 
@@ -33,10 +36,12 @@ root@localhost:~/localsource# tree -L 2
 ### 修改文件
 
 1. 修改 localsource/smartdns/Makefile 文件和 localsource/luci-app-smartdns/Makefile 文件中的版本号：
+
    修改 PKG_VERSION:= 改为新版本号（比如我当前的自编号为1.2022.v37.2.10
 
 2. 到openwrt项目文件夹，修改feeds.conf（如果没有这个文件就复制feeds.conf.default 到 feeds.conf），在最后一行增加
    `src-link custom /root/localsource`
+
    其中 /root/localsource 为本地源文件夹的**绝对路径**
 
 3. 执行 
