@@ -34,11 +34,21 @@ root@localhost:~/localsource# tree -L 2
 1. 修改 localsource/smartdns/Makefile 文件和 localsource/luci-app-smartdns/Makefile 文件中的版本号：
    修改 PKG_VERSION:= 改为新版本号（比如我当前的自编号为1.2022.v37.2.10
 
-2. 到openwrt项目文件夹，修改feeds.conf（如果没有这个文件就复制feeds.conf.default 到 feeds.conf），在最后一行增加
+2. 修改 localsource/smartdns/Makefile 文件，删除以下开头的6行：
+```
+PKG_SOURCE:=
+PKG_SOURCE_SUBDIR:=
+PKG_SOURCE_PROTO:=
+PKG_SOURCE_URL:=
+PKG_SOURCE_VERSION:=
+PKG_MIRROR_HASH:=
+```
+
+3. 到openwrt项目文件夹，修改feeds.conf（如果没有这个文件就复制feeds.conf.default 到 feeds.conf），在最后一行增加
    `src-link custom /root/localsource`
    其中 /root/localsource 为本地源文件夹的**绝对路径**
 
-3. 执行 ./scripts/feeds update -a && ./scripts/feeds install -a
+3. 执行 `./scripts/feeds update -a && ./scripts/feeds install -a`
 
 ### 编译
 
