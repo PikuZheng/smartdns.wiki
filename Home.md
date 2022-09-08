@@ -1,1 +1,1 @@
-Welcome to the smartdns wiki!
+请查阅右侧清单
