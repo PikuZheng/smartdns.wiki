@@ -12,7 +12,9 @@
 
    复制 smartdns 项目中 package/luci-compat/files/luci/i18n/smartdns.zh-cn.po 到 localsource/luci-app-smartdns/po/zh-cn/
 
-   （此处也可直接引用 luci-app-smartdns 项目 lede 分支文件）
+   （此处也可直接引用 luci-app-smartdns 项目 lede 分支文件。如果选用 package/luci 可参考 luci-app-smartdns 项目的 master 分支）
+
+   （注意： coolsnowwolf 及其衍生的分支不支持 luci-app-smartdns，必须用 luci-app-smartdns-compat）
 5. 复制 luci-app-smartdns 项目 lede 分支中的 Makefile 文件到 localsource/luci-app-smartdns/
 
 此时 localsource 文件夹结构如下（以下只显示第一层子文件夹和文件，其他省略；其中带<>的表示文件夹，其他为文件）：
