@@ -11,8 +11,6 @@
 
    复制 smartdns 项目中 package/luci-compat/control/ 内所有文件和子文件夹到 localsource/luci-app-smartdns/control/
 
-   复制 smartdns 项目中 package/luci-compat/files/luci/i18n/smartdns.zh-cn.po 到 localsource/luci-app-smartdns/po/zh-cn/
-
    （此处也可直接引用 luci-app-smartdns 项目 lede 分支文件。如果选用 package/luci 可参考 luci-app-smartdns 项目的 master 分支）
 
    （注意： coolsnowwolf 及其衍生的分支不支持 luci-app-smartdns，必须用 luci-app-smartdns-compat）
@@ -22,11 +20,10 @@
 ```
 root@localhost:~/localsource# tree -L 2
 .
-├── <luci-app-smartdns>              <-----此文件夹结构与 luci-app-smartdns 项目完全相同
+├── <luci-app-smartdns>
 │   ├── <control>
 │   ├── <luasrc>
 │   ├── Makefile
-│   ├── po
 │   └── <root>
 └── <smartdns>
     ├── address.conf
@@ -44,13 +41,21 @@ root@localhost:~/localsource# tree -L 2
 1. 修改 localsource/smartdns/Makefile 文件和 localsource/luci-app-smartdns/Makefile 文件中的版本号：
 
    修改 PKG_VERSION:= 改为新版本号（比如我当前的自编号为1.2022.v37.2.10
+2. 修改 localsource/luci-app-smartdns/Makefile，在最后一行#的上方添加
+```
+define Build/Prepare
+        $(foreach po,$(wildcard ${CURDIR}/luasrc/i18n/*.po), \
+                po2lmo $(po) $(PKG_BUILD_DIR)/$(patsubst %.po,%.lmo,$(notdir $(po)));)
+endef
+# call BuildPackage - OpenWrt buildroot signature                <-----这行是原有的不要动
+```
 
-2. 到openwrt项目文件夹，修改feeds.conf（如果没有这个文件就复制feeds.conf.default 到 feeds.conf），在最后一行增加
+3. 到openwrt项目文件夹，修改feeds.conf（如果没有这个文件就复制feeds.conf.default 到 feeds.conf），在最后一行增加
    `src-link custom /root/localsource`
 
    其中 /root/localsource 为本地源文件夹的**绝对路径**
 
-3. 执行 
+4. 执行 
 ```
 ./scripts/feeds update -a && ./scripts/feeds install -a
 ./scripts/feeds uninstall smartdns luci-app-smartdns
