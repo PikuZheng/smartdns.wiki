@@ -41,16 +41,13 @@ root@localhost:~/localsource# tree -L 2
 1. 修改 localsource/smartdns/Makefile 文件和 localsource/luci-app-smartdns/Makefile 文件中的版本号：
 
    修改 PKG_VERSION:= 改为新版本号（比如我当前的自编号为1.2022.v37.2.10
-2. 修改 localsource/luci-app-smartdns/Makefile，在最后一行#的上方添加
-```
-define Build/Prepare
-        $(foreach po,$(wildcard ${CURDIR}/luasrc/i18n/*.po), \
-                po2lmo $(po) $(PKG_BUILD_DIR)/$(patsubst %.po,%.lmo,$(notdir $(po)));)
-endef
-# call BuildPackage - OpenWrt buildroot signature                <-----这行是原有的不要动
-```
+2. 到 localsource/luci-app-smartdns/luasrc/i18n 文件夹，执行`po2lmo smartdns.zh-cn.po smartdns.zh-cn.lmo`
 
-3. 到openwrt项目文件夹，修改feeds.conf（如果没有这个文件就复制feeds.conf.default 到 feeds.conf），在最后一行增加
+   （如果提示没有po2lmo，就先到 openwrt 项目文件夹 `make package/feeds/luci/luci-base/compile`）
+
+   （这个地方折腾了很久，但这个方法不符合规范。如果你有更好的方法请务必告诉我）
+
+3. 到 openwrt 项目文件夹，修改 feeds.conf（如果没有这个文件就复制feeds.conf.default 到 feeds.conf），在最后一行增加
    `src-link custom /root/localsource`
 
    其中 /root/localsource 为本地源文件夹的**绝对路径**
