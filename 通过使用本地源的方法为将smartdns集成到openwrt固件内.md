@@ -3,6 +3,7 @@
 1. 建一个本地源文件夹，比如我的是 localsource
 2. 在本地源文件夹内建两个子文件夹，分别命名为 smartdns 和 luci-app-smartdns
 3. 复制 smartdns 项目中 package/openwrt/ 内所有文件和子文件夹到 localsource/smartdns/ 
+
    复制 smartdns 项目中的 /src/ 内所有文件和子文件夹到 localsource/smartdns/src/
 4. 复制 smartdns 项目中 package/luci-compat/files/luci/ 内所有文件和子文件夹到 localsource/luci-app-smartdns/luasrc/
 
