@@ -131,10 +131,6 @@ SourcePath=/etc/init.d/unbound
 ExecStart=/etc/init.d/unbound start
 ExecStop=/etc/init.d/unbound stop
 ```
-```
-chmod 755 /etc/init.d/unbound
-systemctl daemon-reload
-```
 配置文件 /etc/unbound/unbound.conf
 ```
 server:
@@ -202,4 +198,11 @@ server:
 forward-zone:
     name: "."
     forward-addr: 8.8.8.8
+```
+运行
+```
+chmod 755 /etc/init.d/unbound
+systemctl daemon-reload
+systemctl enable unbound
+systemctl start unbound
 ```
