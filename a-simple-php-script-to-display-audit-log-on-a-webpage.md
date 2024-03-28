@@ -67,3 +67,13 @@ function ischinaip($target){
 }
 ?>
 ```
+
+其中 china-ip-ranges-ipv4.php 为记录了国内 ip （转为数值后）的有序数组，形如
+```
+$ip_range=array(
+0 =>array("left"=> 16844800, "right"=> 16845055),
+1 =>array("left"=> 16909312, "right"=> 16909567),
+2 =>array("left"=> 17301760, "right"=> 17302015),
+3 =>array("left"=> 17303552, "right"=> 17303807),
+4 =>array("left"=> 17563648, "right"=> 17825791),
+5 =>array("left"=> 18350080, "right"=> 18874367),
