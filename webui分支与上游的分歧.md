@@ -12,5 +12,4 @@ https://github.com/PikuZheng/smartdns-webui
 |src/components/dashboard/overview/top-domain.tsx|调整默认行间距|
 |src/components/dashboard/query-log/query-log-table.tsx|调整默认列宽；调整默认行间距；增加按钮允许隐藏默认值；在域名列显示完整时不要出现tootip；禁用https下点击复制；禁用不支持的列筛选器；调整日期筛选器精确到分钟|
 |src/components/dashboard/upstream-servers/upstream-servers-table.tsx|调整默认列宽；调整默认行间距；禁用https下点击复制|
-|src/components/dashboard/term/xterm.tsx|增加注释|
 
