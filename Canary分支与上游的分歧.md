@@ -6,13 +6,13 @@
 
 ~[ff68e236](https://github.com/PikuZheng/smartdns/commit/ff68e2361ad50cd42add7e6a57b49f92191d2f3a) 纠正全局配置`serve-expired no`不工作问题~
 
-[db7cc1ef](https://github.com/PikuZheng/smartdns/commit/db7cc1efe24d310b3cd25dac94f6a8e0c90f7559) 纠正`force-qtype-SOA`和`force-https-soa`在ui中错误记录为"未阻止"
+~[db7cc1ef](https://github.com/PikuZheng/smartdns/commit/db7cc1efe24d310b3cd25dac94f6a8e0c90f7559) 纠正`force-qtype-SOA`和`force-https-soa`在ui中错误记录为"未阻止"~
 
 [7c0ccbab](https://github.com/PikuZheng/smartdns/commit/7c0ccbabbbd9af20a9e7cafc34bfbb037fce44d2) 增大ui并发池以避免高并发时排队
 
-[61078ac2](https://github.com/PikuZheng/smartdns/commit/61078ac2b905b8fd53b8452ae2053848b0976c83) 纠正hpack表编解码不正确问题
+~[61078ac2](https://github.com/PikuZheng/smartdns/commit/61078ac2b905b8fd53b8452ae2053848b0976c83) 纠正hpack表编解码不正确问题~
 
-[bc7028d0](https://github.com/PikuZheng/smartdns/commit/bc7028d099b4746e1daa83d4f7f2d05c57ec26a5) 修改hpack表编解码可能溢出问题
+~[bc7028d0](https://github.com/PikuZheng/smartdns/commit/bc7028d099b4746e1daa83d4f7f2d05c57ec26a5) 修改hpack表编解码可能溢出问题~
 
 [8ef0b515](https://github.com/PikuZheng/smartdns/commit/8ef0b515d8cdfd1b123e15c2ae69517617e0c527) 纠正nfset表超时不正确问题
 
