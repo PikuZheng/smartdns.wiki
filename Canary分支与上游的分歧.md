@@ -6,6 +6,8 @@
 
 [952845a8](https://github.com/PikuZheng/smartdns/commit/952845a86f73c3e53f72e83c06e6b7eb055b8643) 收到Hpack表大小变更指令时，拒绝超出规范的值 *
 
-*注：hpack问题上游已修复，但本分支与上游的修复略有不同
+*注：hpack问题上游已修复，但本分支与上游的修复略有不同（主要是变量类型不同，以及显式转换数据类型以避免计算误差uuj）。
 
 [8ef0b515](https://github.com/PikuZheng/smartdns/commit/8ef0b515d8cdfd1b123e15c2ae69517617e0c527) 纠正nfset表超时不正确问题
+
+[633e571e](https://github.com/PikuZheng/smartdns/commit/633e571e40dee7e67fbe839b966cb061eed5e1aa#diff-ff9a96b5823e26327ef93594dc8094869e2aa0003c7340fad033ed374ab5786fR372-R382) 以及 [633e571e](https://github.com/PikuZheng/smartdns/commit/633e571e40dee7e67fbe839b966cb061eed5e1aa#diff-9189f08fa44bd92ffc0551f9f60c694c6c16feef259f114532dffe46f9c2b3a7R517-R525) [633e571e](https://github.com/PikuZheng/smartdns/commit/633e571e40dee7e67fbe839b966cb061eed5e1aa#diff-9189f08fa44bd92ffc0551f9f60c694c6c16feef259f114532dffe46f9c2b3a7R517-R518)[633e571e](https://github.com/PikuZheng/smartdns/commit/633e571e40dee7e67fbe839b966cb061eed5e1aa#diff-9189f08fa44bd92ffc0551f9f60c694c6c16feef259f114532dffe46f9c2b3a7R524-R525) 兼容openssl 1.0 - 4.0
