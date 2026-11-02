@@ -4,7 +4,7 @@
 
 [e3455501](https://github.com/PikuZheng/smartdns/commit/e3455501ef349b7ccf9a2598f228411a5393d931) 连接到tcp上游后进行连接检查，避免虚假连接
 
-[ff68e236](https://github.com/PikuZheng/smartdns/commit/ff68e2361ad50cd42add7e6a57b49f92191d2f3a) 纠正全局配置`serve-expired no`不工作问题
+~[ff68e236](https://github.com/PikuZheng/smartdns/commit/ff68e2361ad50cd42add7e6a57b49f92191d2f3a) 纠正全局配置`serve-expired no`不工作问题~
 
 [db7cc1ef](https://github.com/PikuZheng/smartdns/commit/db7cc1efe24d310b3cd25dac94f6a8e0c90f7559) 纠正`force-qtype-SOA`和`force-https-soa`在ui中错误记录为"未阻止"
 
