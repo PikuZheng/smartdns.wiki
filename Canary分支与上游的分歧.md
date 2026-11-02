@@ -22,6 +22,6 @@
 
 [633e571e](https://github.com/PikuZheng/smartdns/commit/633e571e40dee7e67fbe839b966cb061eed5e1aa) 纠正了一些openssl调用问题
 
-[5bc617d7](https://github.com/PikuZheng/smartdns/commit/5bc617d740a4952d78235e8a6776a7c2437361a3) 纠正domain-set更新时domain-rule配置覆盖会扩大到整个domain-set问题，防止domain-rule移除时发生越界
+~[5bc617d7](https://github.com/PikuZheng/smartdns/commit/5bc617d740a4952d78235e8a6776a7c2437361a3) 纠正domain-set更新时domain-rule配置覆盖会扩大到整个domain-set问题，防止domain-rule移除时发生越界~
 
 [6a5f9b28](https://github.com/PikuZheng/smartdns/commit/6a5f9b28751226aa92591932b9f18e8eb5759f13) 纠正`fastest-response`时首个上游应答不参与缓存测速排序问题
