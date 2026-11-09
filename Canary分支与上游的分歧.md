@@ -12,6 +12,8 @@
 
 [0b1b3e70](https://github.com/PikuZheng/smartdns/commit/0b1b3e70a6880ce0cc177f3347eda3da733554e6) UI 的“查询日志”的“组”可以使用“default”作为默认组筛选条件
 
-20261107: 包含上游PR #2488、#2489、#2490、#2491、#2493、#2495
+包含上游PR #2488、#2489、#2490、#2491、#2493、#2495
 
 [4d4260fe](https://github.com/PikuZheng/smartdns/commit/4d4260fe1a21c623565ece34ee6099eefe7e8c61) 对ui数据库进行强制收缩以释放空间（首次可能需要2-4小时完成）
+
+包含上游PR #2497
