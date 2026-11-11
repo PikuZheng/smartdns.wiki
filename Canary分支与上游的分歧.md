@@ -6,14 +6,17 @@
 
 [952845a8](https://github.com/PikuZheng/smartdns/commit/952845a86f73c3e53f72e83c06e6b7eb055b8643) 收到Hpack表大小变更指令时，拒绝超出规范的值 *
 
-*注：hpack问题上游已修复，但本分支与上游的修复略有不同（主要是变量类型不同，以及显式转换数据类型以避免计算误差）。
+[2b0c1fe0](https://github.com/PikuZheng/smartdns/commit/2b0c1fe0336ee718bc36492651e27516e86dc4f6) 正确处理hpack表大小变更和hpack错误 **
+
+*注：hpack问题上游已修复，但本分支与上游的修复略有不同（主要是变量类型不同，以及显式转换数据类型以避免计算误差）。  
+**注：日常使用中不会遇到hpack表大小变更的情况，本修改未经验证。
 
 [633e571e](https://github.com/PikuZheng/smartdns/commit/633e571e40dee7e67fbe839b966cb061eed5e1aa#diff-ff9a96b5823e26327ef93594dc8094869e2aa0003c7340fad033ed374ab5786fR372-R382) 以及 [633e571e](https://github.com/PikuZheng/smartdns/commit/633e571e40dee7e67fbe839b966cb061eed5e1aa#diff-9189f08fa44bd92ffc0551f9f60c694c6c16feef259f114532dffe46f9c2b3a7R517-R525) [633e571e](https://github.com/PikuZheng/smartdns/commit/633e571e40dee7e67fbe839b966cb061eed5e1aa#diff-9189f08fa44bd92ffc0551f9f60c694c6c16feef259f114532dffe46f9c2b3a7R517-R518)[633e571e](https://github.com/PikuZheng/smartdns/commit/633e571e40dee7e67fbe839b966cb061eed5e1aa#diff-9189f08fa44bd92ffc0551f9f60c694c6c16feef259f114532dffe46f9c2b3a7R524-R525) 兼容openssl 1.0 - 4.0
 
 [0b1b3e70](https://github.com/PikuZheng/smartdns/commit/0b1b3e70a6880ce0cc177f3347eda3da733554e6) UI 的“查询日志”的“组”可以使用“default”作为默认组筛选条件
 
-包含上游PR #2488、#2489、#2490、#2491、#2493、#2495
+包含上游PR #2488、#2489、~#2490~、#2491、#2493、#2495
 
 [4d4260fe](https://github.com/PikuZheng/smartdns/commit/4d4260fe1a21c623565ece34ee6099eefe7e8c61) 对ui数据库进行强制收缩以释放空间（首次可能需要2-4小时完成）
 
-包含上游PR #2497
+包含上游PR #2497、#2503
