@@ -8,8 +8,10 @@
 
 [2b0c1fe0](https://github.com/PikuZheng/smartdns/commit/2b0c1fe0336ee718bc36492651e27516e86dc4f6) 正确处理hpack表大小变更和hpack错误 **
 
+[e91fe8f5](https://github.com/PikuZheng/smartdns/commit/e91fe8f53ab543efe8311043ea980e2a8dd5311d) 连接安全防护和错误处理 **
+
 *注：hpack问题上游已修复，但本分支与上游的修复略有不同（主要是变量类型不同，以及显式转换数据类型以避免计算误差）。  
-**注：本修改参考上游PR#2490。日常使用中不会遇到hpack表大小变更的情况，本修改未经验证。
+**注：本修改参考上游PR#2490、#2505。日常使用中不会遇到hpack表大小变更的情况和对端构造恶意指令的情况，本修改未经验证。
 
 [633e571e](https://github.com/PikuZheng/smartdns/commit/633e571e40dee7e67fbe839b966cb061eed5e1aa#diff-ff9a96b5823e26327ef93594dc8094869e2aa0003c7340fad033ed374ab5786fR372-R382) 以及 [633e571e](https://github.com/PikuZheng/smartdns/commit/633e571e40dee7e67fbe839b966cb061eed5e1aa#diff-9189f08fa44bd92ffc0551f9f60c694c6c16feef259f114532dffe46f9c2b3a7R517-R525) [633e571e](https://github.com/PikuZheng/smartdns/commit/633e571e40dee7e67fbe839b966cb061eed5e1aa#diff-9189f08fa44bd92ffc0551f9f60c694c6c16feef259f114532dffe46f9c2b3a7R517-R518)[633e571e](https://github.com/PikuZheng/smartdns/commit/633e571e40dee7e67fbe839b966cb061eed5e1aa#diff-9189f08fa44bd92ffc0551f9f60c694c6c16feef259f114532dffe46f9c2b3a7R524-R525) 兼容openssl 1.0 - 4.0
 
