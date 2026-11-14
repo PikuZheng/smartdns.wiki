@@ -1,3 +1,5 @@
+### 有关http/2的修改：
+
 [7c0ccbab](https://github.com/PikuZheng/smartdns/commit/7c0ccbabbbd9af20a9e7cafc34bfbb037fce44d2) 增大ui并发池以避免高并发时排队
 
 [61078ac2](https://github.com/PikuZheng/smartdns/commit/61078ac2b905b8fd53b8452ae2053848b0976c83) 纠正hpack表编解码不正确问题 *
@@ -10,15 +12,24 @@
 
 [e91fe8f5](https://github.com/PikuZheng/smartdns/commit/e91fe8f53ab543efe8311043ea980e2a8dd5311d) 连接安全防护和错误处理 **
 
-*注：hpack问题上游已修复，但本分支与上游的修复略有不同（主要是变量类型不同，以及显式转换数据类型以避免计算误差）。  
-**注：本修改参考上游PR#2490、#2505。日常使用中不会遇到hpack表大小变更的情况和对端构造恶意指令的情况，本修改未经验证。
+[beb49814](https://github.com/PikuZheng/smartdns/commit/beb498142d131501e2d4ecd6a0318c4ccf846d34) 修正作为客户端可能重复关闭连接的问题 ***  
 
-[633e571e](https://github.com/PikuZheng/smartdns/commit/633e571e40dee7e67fbe839b966cb061eed5e1aa#diff-ff9a96b5823e26327ef93594dc8094869e2aa0003c7340fad033ed374ab5786fR372-R382) 以及 [633e571e](https://github.com/PikuZheng/smartdns/commit/633e571e40dee7e67fbe839b966cb061eed5e1aa#diff-9189f08fa44bd92ffc0551f9f60c694c6c16feef259f114532dffe46f9c2b3a7R517-R525) [633e571e](https://github.com/PikuZheng/smartdns/commit/633e571e40dee7e67fbe839b966cb061eed5e1aa#diff-9189f08fa44bd92ffc0551f9f60c694c6c16feef259f114532dffe46f9c2b3a7R517-R518)[633e571e](https://github.com/PikuZheng/smartdns/commit/633e571e40dee7e67fbe839b966cb061eed5e1aa#diff-9189f08fa44bd92ffc0551f9f60c694c6c16feef259f114532dffe46f9c2b3a7R524-R525) 兼容openssl 1.0 - 4.0
+[5051d2f6](https://github.com/PikuZheng/smartdns/commit/5051d2f6417ecdc4a55d9e42bec7aee8858a1b66) 修正http2-client连接握手失败或对端主动关闭后资源不释放问题 ***
+
+*注：hpack问题上游已修复，但本分支与上游的修复略有不同（主要是变量类型不同，以及显式转换数据类型以避免计算误差）。  
+**注：本修改参考上游PR#2490、#2505。日常使用中不会遇到hpack表大小变更的情况和对端构造恶意指令的情况，本修改未经验证。  
+***注：修复包含但不限于http/2连接
+
+### 有关 UI 的修改
 
 [0b1b3e70](https://github.com/PikuZheng/smartdns/commit/0b1b3e70a6880ce0cc177f3347eda3da733554e6) UI 的“查询日志”的“组”可以使用“default”作为默认组筛选条件
 
-包含上游PR #2488、#2489、~#2490~、#2491、#2493、#2495
-
 [4d4260fe](https://github.com/PikuZheng/smartdns/commit/4d4260fe1a21c623565ece34ee6099eefe7e8c61) 对ui数据库进行强制收缩以释放空间（首次可能需要2-4小时完成）
 
-包含上游PR #2497、#2503
+### 其他  
+包含上游PR #2488、#2489、~#2490~、#2491、#2493、#2495  
+包含上游PR #2497、#2503  
+
+[633e571e](https://github.com/PikuZheng/smartdns/commit/633e571e40dee7e67fbe839b966cb061eed5e1aa#diff-ff9a96b5823e26327ef93594dc8094869e2aa0003c7340fad033ed374ab5786fR372-R382) 以及 [633e571e](https://github.com/PikuZheng/smartdns/commit/633e571e40dee7e67fbe839b966cb061eed5e1aa#diff-9189f08fa44bd92ffc0551f9f60c694c6c16feef259f114532dffe46f9c2b3a7R517-R525)  [633e571e](https://github.com/PikuZheng/smartdns/commit/633e571e40dee7e67fbe839b966cb061eed5e1aa#diff-9189f08fa44bd92ffc0551f9f60c694c6c16feef259f114532dffe46f9c2b3a7R517-R518) [633e571e](https://github.com/PikuZheng/smartdns/commit/633e571e40dee7e67fbe839b966cb061eed5e1aa#diff-9189f08fa44bd92ffc0551f9f60c694c6c16feef259f114532dffe46f9c2b3a7R524-R525) 兼容openssl 1.0 - 4.0
+
+[6e99ff70](https://github.com/PikuZheng/smartdns/commit/6e99ff706f246dc1af3fec34955db49139ce714b) 修正 tls-client/https-client/tcp-client/http-client（http/1.1）连接超时关闭后资源不释放问题（经过长期观察，在3000次查询/小时的情况下，内存使用量约增长1MB/小时。此修改尝试纠正可能缓慢的内存泄露，或者某些空闲资源长期无法被释放问题。）  
