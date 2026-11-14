@@ -1,7 +1,5 @@
 ### 有关http/2的修改：
 
-[7c0ccbab](https://github.com/PikuZheng/smartdns/commit/7c0ccbabbbd9af20a9e7cafc34bfbb037fce44d2) 增大ui并发池以避免高并发时排队
-
 [61078ac2](https://github.com/PikuZheng/smartdns/commit/61078ac2b905b8fd53b8452ae2053848b0976c83) 纠正hpack表编解码不正确问题 *
 
 [bc7028d0](https://github.com/PikuZheng/smartdns/commit/bc7028d099b4746e1daa83d4f7f2d05c57ec26a5) 修改hpack表编解码可能溢出问题 *
@@ -21,6 +19,8 @@
 ***注：修复包含但不限于http/2连接
 
 ### 有关 UI 的修改
+
+[7c0ccbab](https://github.com/PikuZheng/smartdns/commit/7c0ccbabbbd9af20a9e7cafc34bfbb037fce44d2) 增大ui并发池以避免高并发时排队
 
 [0b1b3e70](https://github.com/PikuZheng/smartdns/commit/0b1b3e70a6880ce0cc177f3347eda3da733554e6) UI 的“查询日志”的“组”可以使用“default”作为默认组筛选条件
 
