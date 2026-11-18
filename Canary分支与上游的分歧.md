@@ -24,7 +24,11 @@
 
 [0b1b3e70](https://github.com/PikuZheng/smartdns/commit/0b1b3e70a6880ce0cc177f3347eda3da733554e6) UI 的“查询日志”的“组”可以使用“default”作为默认组筛选条件
 
-[4d4260fe](https://github.com/PikuZheng/smartdns/commit/4d4260fe1a21c623565ece34ee6099eefe7e8c61) 对ui数据库进行强制收缩以释放空间（首次可能需要2-4小时完成）
+[4d4260fe](https://github.com/PikuZheng/smartdns/commit/4d4260fe1a21c623565ece34ee6099eefe7e8c61) 对ui数据库进行强制收缩以释放空间（首次可能需要2-4小时完成）  
+
+[b70a90dd](https://github.com/PikuZheng/smartdns/commit/b70a90dd275b920224c0dd9d1fcae416a8764f8f) 限制单次查询使用的最小内存  
+
+[76e6bc54](https://github.com/PikuZheng/smartdns/commit/76e6bc54e721833f6596b62bbef6f7a0bc886ed2) 仅在 UI 打开时更新“最多查询客户端”和“最多查询域名”
 
 ### 其他  
 包含上游PR #2488、#2489、~#2490~、#2491、#2493、#2495  
@@ -33,3 +37,7 @@
 [633e571e](https://github.com/PikuZheng/smartdns/commit/633e571e40dee7e67fbe839b966cb061eed5e1aa#diff-ff9a96b5823e26327ef93594dc8094869e2aa0003c7340fad033ed374ab5786fR372-R382) 以及 [633e571e](https://github.com/PikuZheng/smartdns/commit/633e571e40dee7e67fbe839b966cb061eed5e1aa#diff-9189f08fa44bd92ffc0551f9f60c694c6c16feef259f114532dffe46f9c2b3a7R517-R525)  [633e571e](https://github.com/PikuZheng/smartdns/commit/633e571e40dee7e67fbe839b966cb061eed5e1aa#diff-9189f08fa44bd92ffc0551f9f60c694c6c16feef259f114532dffe46f9c2b3a7R517-R518) [633e571e](https://github.com/PikuZheng/smartdns/commit/633e571e40dee7e67fbe839b966cb061eed5e1aa#diff-9189f08fa44bd92ffc0551f9f60c694c6c16feef259f114532dffe46f9c2b3a7R524-R525) 兼容openssl 1.0 - 4.0
 
 [6e99ff70](https://github.com/PikuZheng/smartdns/commit/6e99ff706f246dc1af3fec34955db49139ce714b) 修正 tls-client/https-client/tcp-client/http-client（http/1.1）连接超时关闭后资源不释放问题（经过长期观察，在3000次查询/小时的情况下，内存使用量约增长1MB/小时。此修改尝试纠正可能缓慢的内存泄露，或者某些空闲资源长期无法被释放问题。）  
+
+[44610c2c](https://github.com/PikuZheng/smartdns/commit/44610c2c61490e9317ad79119351f94068924937) 调整关闭fd和 EPOLL_CTL_DEL 的顺序，不允许复用fd（避免误删除正在使用的fd）  
+
+[d44f20a1](https://github.com/PikuZheng/smartdns/commit/d44f20a1866193a39a88c1f3cfccf5e1baaf50eb) 检查系统内核上报的连接状态，避免tcp连接关闭的消息没有传播到应用程序
