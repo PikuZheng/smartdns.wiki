@@ -36,8 +36,8 @@
 
 [633e571e](https://github.com/PikuZheng/smartdns/commit/633e571e40dee7e67fbe839b966cb061eed5e1aa#diff-ff9a96b5823e26327ef93594dc8094869e2aa0003c7340fad033ed374ab5786fR372-R382) 以及 [633e571e](https://github.com/PikuZheng/smartdns/commit/633e571e40dee7e67fbe839b966cb061eed5e1aa#diff-9189f08fa44bd92ffc0551f9f60c694c6c16feef259f114532dffe46f9c2b3a7R517-R525)  [633e571e](https://github.com/PikuZheng/smartdns/commit/633e571e40dee7e67fbe839b966cb061eed5e1aa#diff-9189f08fa44bd92ffc0551f9f60c694c6c16feef259f114532dffe46f9c2b3a7R517-R518) [633e571e](https://github.com/PikuZheng/smartdns/commit/633e571e40dee7e67fbe839b966cb061eed5e1aa#diff-9189f08fa44bd92ffc0551f9f60c694c6c16feef259f114532dffe46f9c2b3a7R524-R525) 兼容openssl 1.0 - 4.0
 
-[6e99ff70](https://github.com/PikuZheng/smartdns/commit/6e99ff706f246dc1af3fec34955db49139ce714b) 修正 tls-client/https-client/tcp-client/http-client（http/1.1）连接超时关闭后资源不释放问题（经过长期观察，在3000次查询/小时的情况下，内存使用量约增长1MB/小时。此修改尝试纠正可能缓慢的内存泄露，或者某些空闲资源长期无法被释放问题。）  
+[6e99ff70](https://github.com/PikuZheng/smartdns/commit/6e99ff706f246dc1af3fec34955db49139ce714b) 修正 tcp（tls-client/https-client/tcp-client/http-client）在连接超时后不关闭问题（如果一个连接反复收到EPOLLHUP或EPOLLERR且没有EPOLLIN，它将反复刷新空闲计时器使连接一直保持，而不进入清理环节）  
 
 [44610c2c](https://github.com/PikuZheng/smartdns/commit/44610c2c61490e9317ad79119351f94068924937) 调整关闭fd和 EPOLL_CTL_DEL 的顺序，不允许复用fd（避免误删除正在使用的fd）  
 
-[d44f20a1](https://github.com/PikuZheng/smartdns/commit/d44f20a1866193a39a88c1f3cfccf5e1baaf50eb) 检查系统内核上报的连接状态，避免tcp连接关闭的消息没有传播到应用程序
+[d44f20a1](https://github.com/PikuZheng/smartdns/commit/d44f20a1866193a39a88c1f3cfccf5e1baaf50eb) 检查系统内核上报的连接状态，避免tcp连接关闭的消息没有传播到应用程序（6e99ff70的补充）
