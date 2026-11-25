@@ -28,7 +28,9 @@
 
 [b70a90dd](https://github.com/PikuZheng/smartdns/commit/b70a90dd275b920224c0dd9d1fcae416a8764f8f) 限制单次查询使用的最小内存  
 
-[76e6bc54](https://github.com/PikuZheng/smartdns/commit/76e6bc54e721833f6596b62bbef6f7a0bc886ed2) 仅在 UI 打开时更新“最多查询客户端”和“最多查询域名”
+[76e6bc54](https://github.com/PikuZheng/smartdns/commit/76e6bc54e721833f6596b62bbef6f7a0bc886ed2) 仅在 UI 打开时更新“最多查询客户端”和“最多查询域名”  
+
+[ea8e02f9](https://github.com/PikuZheng/smartdns/commit/ea8e02f9e184fe3892a8f265a2d9007194c5a2f5) 只读查询优化  
 
 ### 其他  
 包含上游PR #2488、#2489、~#2490~、#2491、#2493、#2495  
