@@ -34,7 +34,7 @@
 
 ### 其他  
 包含上游PR #2488、#2489、~#2490~、#2491、#2493、#2495  
-包含上游PR #2497、#2503  
+包含上游PR #2503  
 
 [633e571e](https://github.com/PikuZheng/smartdns/commit/633e571e40dee7e67fbe839b966cb061eed5e1aa#diff-ff9a96b5823e26327ef93594dc8094869e2aa0003c7340fad033ed374ab5786fR372-R382) 以及 [633e571e](https://github.com/PikuZheng/smartdns/commit/633e571e40dee7e67fbe839b966cb061eed5e1aa#diff-9189f08fa44bd92ffc0551f9f60c694c6c16feef259f114532dffe46f9c2b3a7R517-R525)  [633e571e](https://github.com/PikuZheng/smartdns/commit/633e571e40dee7e67fbe839b966cb061eed5e1aa#diff-9189f08fa44bd92ffc0551f9f60c694c6c16feef259f114532dffe46f9c2b3a7R517-R518) [633e571e](https://github.com/PikuZheng/smartdns/commit/633e571e40dee7e67fbe839b966cb061eed5e1aa#diff-9189f08fa44bd92ffc0551f9f60c694c6c16feef259f114532dffe46f9c2b3a7R524-R525) 兼容openssl 1.0 - 4.0
 
