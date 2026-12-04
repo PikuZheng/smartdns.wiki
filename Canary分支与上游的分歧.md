@@ -44,4 +44,6 @@
 
 [d44f20a1](https://github.com/PikuZheng/smartdns/commit/d44f20a1866193a39a88c1f3cfccf5e1baaf50eb) 检查系统内核上报的连接状态，避免tcp连接关闭的消息没有传播到应用程序（6e99ff70的补充）  
 
-[a2c0445b](https://github.com/PikuZheng/smartdns/commit/a2c0445b06577da94670dba85d7f8ce4ca54fb45) 避免fast_ping在早于fast_ping_start()结束时被双重释放  
+[6a9c17d9](https://github.com/PikuZheng/smartdns/commit/6a9c17d95ed670fd1f7144426ab8455b10bea5d9) 重构fast_ping，避免释放后引用  
+
+[4f88bc25](https://github.com/PikuZheng/smartdns/commit/4f88bc25328b4f7e52b3d8ac7585e775d9bfc49a) 将server组计入上游查询的应答匹配机制中，避免在收到外部精心构造的虚假应答包污染查询结果  
