@@ -44,6 +44,12 @@
 
 [d44f20a1](https://github.com/PikuZheng/smartdns/commit/d44f20a1866193a39a88c1f3cfccf5e1baaf50eb) 检查系统内核上报的连接状态，避免tcp连接关闭的消息没有传播到应用程序（6e99ff70的补充）  
 
-[6a9c17d9](https://github.com/PikuZheng/smartdns/commit/6a9c17d95ed670fd1f7144426ab8455b10bea5d9) 重构fast_ping，避免释放后引用  
+[6a9c17d9](https://github.com/PikuZheng/smartdns/commit/6a9c17d95ed670fd1f7144426ab8455b10bea5d9) 和 [fcfaf0a7](https://github.com/PikuZheng/smartdns/commit/fcfaf0a79b9718951f74ebaf254b6fc16678a323)  和 [2b7e62ef](https://github.com/PikuZheng/smartdns/commit/2b7e62ef49abe13ef9536e623348b1e9b58df1ed)重构fast_ping，避免释放后引用；避免短期反复ping同一个ip  
 
 [4f88bc25](https://github.com/PikuZheng/smartdns/commit/4f88bc25328b4f7e52b3d8ac7585e775d9bfc49a) 将server组计入上游查询的应答匹配机制中，避免在收到外部精心构造的虚假应答包污染查询结果  
+
+[5aa7f6c15](https://github.com/PikuZheng/smartdns/commit/5aa7f6c150bea2e19a5e8159f4d60884463d70c8) 和 [b0606f86](https://github.com/PikuZheng/smartdns/commit/b0606f868d471e1907be3279c87b8e31aea7baaf) 和 [c34ffc17](https://github.com/PikuZheng/smartdns/commit/c34ffc17d3e4a9d7d6f54c475c9b77e660a498eb) 纠正一些http/1.1处理路径上的长度计算问题    
+
+[7cd57853](https://github.com/PikuZheng/smartdns/commit/7cd578538b93b2e36ebca4b2b7e25da84a442df8) 加强 max-query-limit 对并发连接数量的限制  
+
+[fa38d2e5](https://github.com/PikuZheng/smartdns/commit/fa38d2e54cfd79aa880f52003071454982f253ec) 加强  tcp-idle-time 对客户端连接超时的限制  
