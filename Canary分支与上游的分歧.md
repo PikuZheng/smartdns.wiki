@@ -14,6 +14,20 @@
 
 [5051d2f6](https://github.com/PikuZheng/smartdns/commit/5051d2f6417ecdc4a55d9e42bec7aee8858a1b66) 修正http2-client连接握手失败或对端主动关闭后资源不释放问题 ***
 
+[438a854f](https://github.com/PikuZheng/smartdns/commit/438a854f11ba808c92a5c1c8d727f4a639e581c5)  减小收发缓冲区大小以减小遭受攻击时的内存放大影响  
+
+[bd612443](https://github.com/PikuZheng/smartdns/commit/bd6124431fd6ab06ccb6762f802de284117fef5b) 增加数据发送缓冲区超时检查，避免待发送数据积压  
+
+[8b730b80](https://github.com/PikuZheng/smartdns/commit/8b730b80cde548726d9564160b615b0e10145438) 提升hpack表查询性能
+
+[dae94e03](https://github.com/PikuZheng/smartdns/commit/dae94e03f2d5ea69981607a8575de925197f9cde) 对于已经进入清理路线的连接，避免其不必要的线程操作  
+
+[314937c1](https://github.com/PikuZheng/smartdns/commit/314937c174a217e70cf48608b3f84d09d99dfcaa) 纠正上游代码对于http头大小限制的混淆，现在分别限制报文头大小和报文头解压后大小  
+
+[7f25d301](https://github.com/PikuZheng/smartdns/commit/7f25d301a53b32766992bbf4e94bf40eeea9143a) 限制收到的settings报文处理以减小受攻击面
+
+[208e3df6](https://github.com/PikuZheng/smartdns/commit/208e3df630606555b58449df18cff66a3480ad65) 限制tls握手频率以避免过于频繁握手包影响其他事件处理 ***
+
 *注：hpack问题上游已修复，但本分支与上游的修复略有不同（主要是变量类型不同，以及显式转换数据类型以避免计算误差）。  
 **注：本修改参考上游PR#2490、#2505。日常使用中不会遇到hpack表大小变更的情况和对端构造恶意指令的情况，本修改未经验证。  
 ***注：修复包含但不限于http/2连接
@@ -52,4 +66,4 @@
 
 [7cd57853](https://github.com/PikuZheng/smartdns/commit/7cd578538b93b2e36ebca4b2b7e25da84a442df8) 加强 max-query-limit 对并发连接数量的限制  
 
-[fa38d2e5](https://github.com/PikuZheng/smartdns/commit/fa38d2e54cfd79aa880f52003071454982f253ec) 加强  tcp-idle-time 对客户端连接超时的限制  
+[fa38d2e5](https://github.com/PikuZheng/smartdns/commit/fa38d2e54cfd79aa880f52003071454982f253ec) 加强 tcp-idle-time 对客户端连接超时的限制  
