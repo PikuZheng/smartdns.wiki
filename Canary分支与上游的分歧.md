@@ -47,7 +47,7 @@
 [ea8e02f9](https://github.com/PikuZheng/smartdns/commit/ea8e02f9e184fe3892a8f265a2d9007194c5a2f5) 只读查询优化  
 
 ### 其他  
-包含上游PR #2488、~#2489、#2490~、#2491、#2493、#2495、#2506  
+包含上游PR #2488、~#2489、#2490~、#2491、#2493、#2495、~#2506~  
 包含上游PR #2503  
 
 [633e571e](https://github.com/PikuZheng/smartdns/commit/633e571e40dee7e67fbe839b966cb061eed5e1aa#diff-ff9a96b5823e26327ef93594dc8094869e2aa0003c7340fad033ed374ab5786fR372-R382) 以及 [633e571e](https://github.com/PikuZheng/smartdns/commit/633e571e40dee7e67fbe839b966cb061eed5e1aa#diff-9189f08fa44bd92ffc0551f9f60c694c6c16feef259f114532dffe46f9c2b3a7R517-R525)  [633e571e](https://github.com/PikuZheng/smartdns/commit/633e571e40dee7e67fbe839b966cb061eed5e1aa#diff-9189f08fa44bd92ffc0551f9f60c694c6c16feef259f114532dffe46f9c2b3a7R517-R518) [633e571e](https://github.com/PikuZheng/smartdns/commit/633e571e40dee7e67fbe839b966cb061eed5e1aa#diff-9189f08fa44bd92ffc0551f9f60c694c6c16feef259f114532dffe46f9c2b3a7R524-R525) 兼容openssl 1.0 - 4.0
@@ -66,4 +66,8 @@
 
 [7cd57853](https://github.com/PikuZheng/smartdns/commit/7cd578538b93b2e36ebca4b2b7e25da84a442df8) 加强 max-query-limit 对并发连接数量的限制  
 
-[fa38d2e5](https://github.com/PikuZheng/smartdns/commit/fa38d2e54cfd79aa880f52003071454982f253ec) 加强 tcp-idle-time 对客户端连接超时的限制  
+[fa38d2e5](https://github.com/PikuZheng/smartdns/commit/fa38d2e54cfd79aa880f52003071454982f253ec) 加强 tcp-idle-time 对客户端连接超时的限制    
+
+[e78ef524](https://github.com/PikuZheng/smartdns/commit/e78ef524730d66a6396f6c09c39d2523e3e63cc8) 纠正对https记录解码的内存泄漏  
+
+[ff06dd23](https://github.com/PikuZheng/smartdns/commit/ff06dd232b07f4f4a03d950125729676d5ce09e1) 拒绝客户端发起的包含0x00字符的查询，以及ptr查询内容必须符合规范  
