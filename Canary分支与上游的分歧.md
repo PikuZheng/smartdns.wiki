@@ -4,8 +4,8 @@
 [1fface03](https://github.com/PikuZheng/smartdns/commit/1fface03a24d01122db7ccc79ab8fd5802fcd4ad) 超过发送限时（30秒）的流从哈希表/链表移除  
 [b3f4952f](https://github.com/PikuZheng/smartdns/commit/b3f4952fdbb0bba464b0733908e559aa440823f0) 纠正http/2连接复用时可能重复发送数据的问题  
 [c224843b](https://github.com/PikuZheng/smartdns/commit/c224843b89425aadbc59dcdb5b862d8f3384e7f6) 修正一些http/2的RFC合规问题  
-[7b877d42](https://github.com/PikuZheng/smartdns/commit/7b877d424b653641e4d2b080922f8dd10929b8ed) 修正http/2流计数和错误处理使其符合RFC  
-[f409307b](https://github.com/PikuZheng/smartdns/commit/f409307b4d11195d42f29e55e13f5c1de0846951) 限制http/2缓冲区大小以减小受攻击面；提前拒绝超出大小的报文；修复RFC合规问题  
+[5731a772](https://github.com/PikuZheng/smartdns/commit/5731a772b87480e63153d7ec0aff4c5186fccbc6) 修正http/2流计数和错误处理使其符合RFC，修改测试使其符合新的预期  
+[8b90aee9](https://github.com/PikuZheng/smartdns/commit/8b90aee9fcee32f0a0a257e7cb087998a29206d8) 限制http/2缓冲区大小以减小受攻击面；提前拒绝超出大小的报文；修复RFC合规问题  
   
 ### 有关 UI 的修改：  
 [fc9ec3db](https://github.com/PikuZheng/smartdns/commit/fc9ec3db6f8b40666ae3284a56cc3ed2fa1e5868) 数据库读写优化；仅在 UI 打开时更新“最多查询客户端”和“最多查询域名”  
@@ -14,7 +14,7 @@
 [d05db218](https://github.com/PikuZheng/smartdns/commit/d05db218ca04c1d05847f35ad8963fcf5da3928b) 限制单次查询使用的最小内存;只读查询优化  
   
 ### 其他  
-[03bb4a82](https://github.com/PikuZheng/smartdns/commit/03bb4a82106ec05f64dcfe4d8731eed6dd47f69f) 将server组计入上游查询的应答匹配机制中，避免在收到外部精心构造的虚假应答包污染查询结果  
+[03bb4a82](https://github.com/PikuZheng/smartdns/commit/03bb4a82106ec05f64dcfe4d8731eed6dd47f69f)和[a0b2ce67](https://github.com/PikuZheng/smartdns/commit/a0b2ce67d5a188d9ca29e91a3eecdb9cecf3838b) 将server组计入上游查询的应答匹配机制中，避免在收到外部精心构造的虚假应答包污染查询结果  
 [550fa22c](https://github.com/PikuZheng/smartdns/commit/550fa22c1bf886e7ae2897a4247b97b78ec8668f) 纠正当http协议恰好收到长度为4096大小的报文数据（不含http头）时溢出问题  
 [0fa6bca3](https://github.com/PikuZheng/smartdns/commit/0fa6bca35b31b3504137df2c4cfd47b596196bd0) 避免短期大量tls握手阻塞正常查询  
 [aecc1cf3](https://github.com/PikuZheng/smartdns/commit/aecc1cf3d8a5e6ccc11e0ad7c54e2431e174467d) 修改超出 max-query-limit 的处理路线，避免不必要的线程操作  
