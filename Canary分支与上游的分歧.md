@@ -12,6 +12,7 @@
 [740dff9a](https://github.com/PikuZheng/smartdns/commit/740dff9a43cb1eaa3d9a7b76af0a7e254d5c2707) 对ui数据库进行强制收缩以释放空间  
 [4bcb4e85](https://github.com/PikuZheng/smartdns/commit/4bcb4e8502c664f99d82175bb4e35c6b488f4468) 增大ui并发池以避免高并发时排队  
 [d05db218](https://github.com/PikuZheng/smartdns/commit/d05db218ca04c1d05847f35ad8963fcf5da3928b) 限制单次查询使用的最小内存;只读查询优化  
+[2b326a18](https://github.com/PikuZheng/smartdns/commit/2b326a1892765068dd8a83ef212b7c7e30f19f06) 消除每次启动时的cpu和内存使用突发  
   
 ### 其他  
 [03bb4a82](https://github.com/PikuZheng/smartdns/commit/03bb4a82106ec05f64dcfe4d8731eed6dd47f69f)和[a0b2ce67](https://github.com/PikuZheng/smartdns/commit/a0b2ce67d5a188d9ca29e91a3eecdb9cecf3838b) 将server组计入上游查询的应答匹配机制中，避免在收到外部精心构造的虚假应答包污染查询结果  
