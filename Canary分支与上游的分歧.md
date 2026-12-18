@@ -4,6 +4,8 @@
 [1fface03](https://github.com/PikuZheng/smartdns/commit/1fface03a24d01122db7ccc79ab8fd5802fcd4ad) 超过发送限时（30秒）的流从哈希表/链表移除  
 [b3f4952f](https://github.com/PikuZheng/smartdns/commit/b3f4952fdbb0bba464b0733908e559aa440823f0) 纠正http/2连接复用时可能重复发送数据的问题  
 [c224843b](https://github.com/PikuZheng/smartdns/commit/c224843b89425aadbc59dcdb5b862d8f3384e7f6) 修正一些http/2的RFC合规问题  
+[7b877d42](https://github.com/PikuZheng/smartdns/commit/7b877d424b653641e4d2b080922f8dd10929b8ed) 修正http/2流计数和错误处理使其符合RFC  
+[f409307b](https://github.com/PikuZheng/smartdns/commit/f409307b4d11195d42f29e55e13f5c1de0846951) 限制http/2缓冲区大小以减小受攻击面；提前拒绝超出大小的报文；修复RFC合规问题  
   
 ### 有关 UI 的修改：  
 [fc9ec3db](https://github.com/PikuZheng/smartdns/commit/fc9ec3db6f8b40666ae3284a56cc3ed2fa1e5868) 数据库读写优化；仅在 UI 打开时更新“最多查询客户端”和“最多查询域名”  
