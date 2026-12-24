@@ -27,3 +27,4 @@
 [2f570a95](https://github.com/PikuZheng/smartdns/commit/2f570a9572e332a36e80fc3cc58abe68c9022d1d) 检查系统内核上报的连接状态，避免tcp连接关闭的消息没有传播到应用程序  
 [985f02f6](https://github.com/PikuZheng/smartdns/commit/985f02f674df24f28d1673684ab268f628bf75a8) 修正 tls-client/https-client/tcp-client/http-client（http/1.1）连接超时关闭后资源不释放问题  
 [2077111c](https://github.com/PikuZheng/smartdns/commit/2077111c3c3e7643f91ba8c6141420af825156bf) 纠正 http3/quic 的qpack_huffman_decode 的结尾校验问题  
+[cbdee34c](https://github.com/PikuZheng/smartdns/commit/cbdee34c7b6121c643cd1be9c1c06d8eabd3a5b3) 在cname规则产生互指（环路）时迅速返回并计入日志  
